@@ -1,6 +1,6 @@
 {
   "username": "Swa-ne",
-  "fetchedAt": "2026-11-28T23:49:09.193Z",
+  "fetchedAt": "2026-11-30T00:32:45.894Z",
   "months": [
     "May",
     "Jun",
@@ -16,8 +16,8 @@
       0,
       0,
       0,
-      2,
-      4,
+      0,
+      0,
       4
     ],
     [
@@ -253,13 +253,22 @@
       0,
       0,
       0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ]
   ],
-  "totalContributions": 27,
+  "totalContributions": 24,
   "stats": {
-    "activeDays": 12,
+    "activeDays": 10,
     "activeWeeks": 7,
     "currentStreak": 0,
-    "longestStreak": 3
+    "longestStreak": 2
   }
 }
